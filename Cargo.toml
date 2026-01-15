@@ -1,0 +1,16 @@
+[package]
+name = "zellij-nav-passthrough"
+version = "0.1.0"
+edition = "2021"
+description = "Zellij plugin for seamless Ctrl+hjkl navigation - passes through to vim, handles navigation for everything else"
+license = "MIT"
+repository = "https://github.com/jbaldwin/zellij-nav-passthrough"
+keywords = ["zellij", "plugin", "navigation", "vim"]
+
+[dependencies]
+zellij-tile = "0.43.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
